@@ -12,7 +12,7 @@
 </table>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=ffffff&center=true&vCenter=true&width=750&lines=3rd-Year+Computer+Science+Undergrad;Backend+Dev+%7C+MERN+%26+Java;AI,+NLP+%26+Blockchain+Enthusiast;Building+Real-World+Projects;Execution+%3E+Theory" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=ffffff&center=true&vCenter=true&width=750&lines=4th-Year+Computer+Science+Undergrad;Backend+Dev+%7C+MERN+%26+Java;AI,+NLP+%26+Blockchain+Enthusiast;Building+Real-World+Projects;Execution+%3E+Theory" />
 </p>
 
 ---
@@ -20,7 +20,7 @@
 ## About Me
 I am a Computer Science Engineering student focused on building rather than just studying. While my foundation is rooted in theoretical computer science, my daily work involves architecting backend systems, exploring NLP and Machine Learning, and researching blockchain consensus models. I build systems that solve actual problems.
 
-* **Currently:** 3rd-Year CS Engineering Undergraduate
+* **Currently:** 4th-Year CS Engineering Undergraduate
 * **Interests:** Backend Architecture, Predictive AI, Distributed Systems
 * **Goal:** Engineer robust systems that prioritize execution over theory.
 
