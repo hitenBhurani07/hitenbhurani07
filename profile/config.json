@@ -1,0 +1,89 @@
+{
+  "username": "hitenBhurani07",
+  "headerName": "HITEN",
+  "role": "Backend & Applied AI Engineer • Execution > Theory",
+  "location": "Maharashtra, India",
+  "about": [
+    { "message": "feat(ai): architecting automated document review & NLP pipelines", "date": "HEAD -> main" },
+    { "message": "build(systems): designing scalable REST APIs & distributed backends", "date": "current" },
+    { "message": "ship(analytics): built multi-metric BI dashboard & expense engines", "date": "recent" },
+    { "message": "init: 4th-year CS engineering - Java, MERN & cloud infrastructure", "date": "2023" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "React", "icon": "react" },
+    { "name": "Android", "icon": "android" },
+    { "name": "AWS EC2", "icon": "amazonwebservices" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "ai-document-review-platform",
+      "url": "https://github.com/hitenBhurani07/ai-document-review-platform",
+      "description": "Automated document parsing and NLP-driven review workflow for structured extraction.",
+      "language": "Python",
+      "tags": ["NLP", "Document AI", "Backend"]
+    },
+    {
+      "name": "Business-Analytics-Dashboard-SR-42-Invictus",
+      "url": "https://github.com/hitenBhurani07/Business-Analytics-Dashboard-SR-42-Invictus",
+      "description": "Interactive telemetry and business KPI visualization engine built for Invictus.",
+      "language": "JavaScript",
+      "tags": ["Analytics", "MERN", "Data Viz"]
+    },
+    {
+      "name": "Expense-Management-System",
+      "url": "https://github.com/hitenBhurani07/Expense-Management-System",
+      "description": "Ledger tracking, category budgeting, and financial reconciliation backend service.",
+      "language": "Java",
+      "tags": ["Finance", "REST API", "SQL"]
+    },
+    {
+      "name": "menstrual_tracker",
+      "url": "https://github.com/hitenBhurani07/menstrual_tracker",
+      "description": "Cycle logging, symptom analytics, and predictive health timeline application.",
+      "language": "JavaScript",
+      "tags": ["HealthTech", "Mobile/Web", "Analytics"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@hitenBhurani07", "url": "https://github.com/hitenBhurani07", "icon": "github" },
+    { "label": "LinkedIn", "handle": "in/hitenbhurani", "url": "https://www.linkedin.com/in/hitenbhurani/", "icon": "linkedin" },
+    { "label": "Email", "handle": "hitenbhurani07@gmail.com", "url": "mailto:hitenbhurani07@gmail.com", "icon": "gmail" }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#FFFFFF",
+      "tile": "#F6F8FA",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "muted": "#656D76",
+      "emerald": "#1A7F37",
+      "cyan": "#0969DA",
+      "violet": "#8250DF",
+      "amber": "#BF8700",
+      "accent": "#1A7F37",
+      "squares": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"]
+    },
+    "dark": {
+      "bg": "#0D1117",
+      "tile": "#161B22",
+      "border": "#30363D",
+      "text": "#F0F6FC",
+      "muted": "#8B949E",
+      "emerald": "#39D353",
+      "cyan": "#38BDF8",
+      "violet": "#A78BFA",
+      "amber": "#F59E0B",
+      "accent": "#39D353",
+      "squares": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"]
+    }
+  }
+}

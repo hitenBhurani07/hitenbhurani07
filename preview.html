@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hiten Bhurani — Profile Card Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #080d12; color: #f0f6fc; font-family: system-ui, sans-serif; }
+    main { width: min(1280px, calc(100% - 32px)); margin: 24px auto 64px; }
+    h1 { margin: 0 0 18px; font-size: 18px; }
+    .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    section { min-width: 0; }
+    section h2 { margin: 0 0 8px; color: #8b949e; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+    .full { width: 100%; display: block; margin: 6px 0; }
+    .half-grid, .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0; }
+    .link-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 6px 0; }
+    .half-grid img, .project-grid img, .link-grid img { width: 100%; display: block; }
+    @media (max-width: 900px) {
+      .modes { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hiten Bhurani — Profile Card Preview</h1>
+    <div class="modes">
+      <section id="dark"><h2>Dark mode</h2></section>
+      <section id="light"><h2>Light mode</h2></section>
+    </div>
+  </main>
+  <script>
+    const image = (mode, name, className = 'full') => {
+      const img = document.createElement('img');
+      img.src = `profile/cards/${name}-${mode}.svg`;
+      img.alt = `${name} card`;
+      img.className = className;
+      return img;
+    };
+
+    for (const mode of ['dark', 'light']) {
+      const section = document.getElementById(mode);
+      for (const name of ['header', 'about', 'stack']) section.appendChild(image(mode, name));
+
+      const stats = document.createElement('div');
+      stats.className = 'half-grid';
+      stats.append(image(mode, 'stats'), image(mode, 'languages'));
+      section.appendChild(stats);
+
+      section.appendChild(image(mode, 'streak'));
+
+      const projects = document.createElement('div');
+      projects.className = 'project-grid';
+      for (const name of ['project-0', 'project-1', 'project-2', 'project-3']) projects.append(image(mode, name));
+      section.appendChild(projects);
+
+      const links = document.createElement('div');
+      links.className = 'link-grid';
+      for (const name of ['link-0', 'link-1', 'link-2']) links.append(image(mode, name));
+      section.appendChild(links);
+      section.appendChild(image(mode, 'footer'));
+    }
+  </script>
+</body>
+</html>
